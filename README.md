@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hola, soy Aldair Andrade
 
-<!--
-**aldair-andrade-data/aldair-andrade-data** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de **8vo ciclo de Ingeniería Industrial en la UNMSM** (Lima, Perú), enfocado en **Business Intelligence y Análisis de Datos** para banca, seguros y fintech, con proyección de mediano plazo hacia **Data Science**.
 
-Here are some ideas to get you started:
+## Enfoque actual
+- Transformar datos operativos y financieros en métricas claras, tableros y soporte a la decisión.
+- Construir una base sólida de modelamiento estadístico y cuantificación antes de dar el salto a ML.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Stack en desarrollo
+- **BI y Consultas:** SQL, Excel, Power BI.
+- **Análisis y Código:** Python, Git y GitHub.
+
+## Portafolio (en construcción)
+- *Próximamente:* repositorios documentados desde cero con problema de negocio, arquitectura, hallazgos y recomendación.
+
+## Contacto
+- **Correo:** aldairand76@gmail.com
+- **Ubicación:** Lima, Perú
